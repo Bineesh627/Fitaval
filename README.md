@@ -5,6 +5,17 @@
 
 ![Fitaval homepage](docs/screenshot.svg)
 
+## Demo
+
+**Live site:** https://www.fitaval.com
+
+This repository is the marketing website. To run it locally instead:
+
+```bash
+python3 -m http.server 8000
+# then visit http://localhost:8000
+```
+
 Marketing website for **Fitaval**, a fitness community platform that helps people discover nearby gyms, join events and challenges, connect with a community and track their progress.
 
 > Discover Fitness. Connect with Community.
@@ -100,4 +111,3 @@ flowchart LR
 - Platform proof: multi-tenant fitness platform with member app, gym CRM and super-admin panel on Django REST.
 - Role: Software Engineer at Fitaval, owning product architecture, engineering and technical roadmap.
 
-<!-- TODO screenshots: marketing homepage, Flutter member app, gym CRM dashboard, super-admin panel. Add live site/demo links when public. -->
