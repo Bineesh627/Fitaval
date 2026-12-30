@@ -70,3 +70,29 @@ When the phone number or location changes, update it in all of these places:
 2. `llms.txt` and `llms-full.txt`
 3. This README
 4. `<lastmod>` in `sitemap.xml`
+
+## About this repository and the Fitaval platform
+
+This repository is the **marketing website** for Fitaval, a static single-page site with no build step. The Fitaval product platform itself is separate and not in this repository: a Flutter member app for Android and iOS, a React gym CRM and a super-admin panel, built on a Django REST API, for a multi-tenant fitness business platform currently at MVP stage.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    V[Visitor] --> M[This repo<br/>static marketing website]
+    M --> P[Fitaval platform]
+    P --> APP[Flutter member app]
+    P --> CRM[React gym CRM]
+    P --> SA[Super-admin panel]
+    APP --> API[Django REST API]
+    CRM --> API
+    SA --> API
+```
+
+## Highlights
+
+- Marketing site with SEO, Open Graph, JSON-LD structured data, sitemap and AI discovery files.
+- Platform proof: multi-tenant fitness platform with member app, gym CRM and super-admin panel on Django REST.
+- Role: Software Engineer at Fitaval, owning product architecture, engineering and technical roadmap.
+
+<!-- TODO screenshots: marketing homepage, Flutter member app, gym CRM dashboard, super-admin panel. Add live site/demo links when public. -->
