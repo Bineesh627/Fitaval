@@ -1,5 +1,10 @@
 # Fitaval
 
+
+## Screenshot
+
+![Fitaval homepage](docs/screenshot.svg)
+
 Marketing website for **Fitaval**, a fitness community platform that helps people discover nearby gyms, join events and challenges, connect with a community and track their progress.
 
 > Discover Fitness. Connect with Community.
